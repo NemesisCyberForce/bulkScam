@@ -432,7 +432,7 @@ The self test runs offline against a local mock server for GitHub, OSV, PyPI, np
 <details>
 <summary>License and Source</summary>
 
-- License: [AGPL v3](LICENSE) or later + [ESOL v2.1](ESOL) or later
+- License: [ESOL v2.1](ESOL) or later
 
 - Source: [NCF](https://github.com/NemesisCyberForce/bulkScam/) by @VolkanSah
 
