@@ -20,7 +20,7 @@ pinned: true
 Use it for free  to check the shit. Have fun & stay secure
 > GPU with own LLM https://huggingface.co/spaces/Alibrown/BulkScam (closed -.. to expensive for us to let it for free run)
 >
-> CPU/Wrapper (same code) https://huggingface.co/spaces/Alibrown/BulkScam-CPU
+> CPU/Wrapper (same code - no GPU just your own LLM Wrapper or free tiers) https://huggingface.co/spaces/Alibrown/BulkScam-CPU
 
 Static and heuristic analysis tool for detecting compromised machine learning repositories, undeclared API wrappers, scam funnels, and malware in git projects and binary files. Nothing from the analyzed target is ever executed. All user interface texts and report messages are in English, code comments are in German.
 
