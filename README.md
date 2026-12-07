@@ -18,7 +18,7 @@ pinned: true
 > **Status:** the German/Turkish READMEs may lag behind this English one. Streamlit files are not part of this Space (see the GitHub repo).
 
 Use it for free  to check the shit. Have fun & stay secure
-> GPU with own LLM https://huggingface.co/spaces/Alibrown/BulkScam
+> GPU with own LLM https://huggingface.co/spaces/Alibrown/BulkScam (closed -.. to expensive for us to let it for free run)
 >
 > CPU/Wrapper (same code) https://huggingface.co/spaces/Alibrown/BulkScam-CPU
 
